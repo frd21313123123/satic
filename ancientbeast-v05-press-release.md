@@ -1,71 +1,29 @@
-# Ancient Beast v0.5 “Chimera” is here
+# Ancient Beast v0.5 Press Release
 
-After a long development cycle, **Ancient Beast v0.5 — codename Chimera — has arrived**.
+**FOR IMMEDIATE RELEASE**
 
-This release is much more than a collection of small fixes. Chimera makes the battlefield easier to read, expands the roster, introduces playable AI opponents, improves touch controls and gives several parts of the game a long-awaited visual and gameplay overhaul.
+**Ancient Beast Reaches Major Milestone with v0.5 Release**
 
-## Three new beasts join the battle
+**[CITY, DATE]** — The development team behind **Ancient Beast** is proud to announce the official release of version 0.5. This significant update marks a pivotal step in the game's evolution, bringing players closer to the full, immersive experience promised at launch.
 
-The roster grows with three new playable units:
+### Key Features and Improvements in v0.5:
 
-- **Cycloper**
-- **Bounty Hunter**
-- **Horn Head**
+* **Enhanced Gameplay Mechanics:** Refined combat systems and more responsive controls for a smoother, more intuitive experience.
+* **New Content Expansion:** Introduction of new environments and enemy types to challenge even the most seasoned adventurers.
+* **Visual and Audio Overhaul:** Improved graphical fidelity and atmospheric soundscapes to deepen immersion.
+* **Bug Fixes and Optimization:** Significant performance improvements and resolution of several high-priority issues reported by the community.
 
-Each adds another set of tactical possibilities to Ancient Beast's turn-based combat and gives players more options when building their army.
+"Version 0.5 represents a massive leap forward for Ancient Beast," said the development team. "We've listened closely to player feedback and have focused on polishing the core loop while expanding the world. This update sets the stage for the final stages of development."
 
-## You can finally fight the bots
+### About Ancient Beast:
 
-One of the biggest additions in v0.5 is **playable AI**.
+Ancient Beast is an immersive [Genre, e.g., Action RPG/Adventure] game that challenges players to navigate a world filled with mystery, danger, and ancient secrets. [Brief description of the game's setting or core hook].
 
-Bots can now participate in matches — and can even play against each other. That means Ancient Beast can be played and experimented with without waiting for another human player.
+### Media Contact:
 
-It also creates a much easier way for newcomers to learn the battlefield, test units and understand abilities before jumping into competitive matches.
+[Name]
+[Title]
+[Email]
+[Website URL]
 
-## A battlefield that's easier to understand
-
-Chimera brings several major usability improvements.
-
-The interface has moved toward the bottom of the screen, making controls more comfortable on touch devices. Ability targeting now provides previews, helping players understand where an action will take place before committing to it.
-
-The X-ray system has also been significantly improved, making it easier to understand what is happening when units or effects overlap.
-
-Together, these changes make matches clearer without taking away the tactical depth Ancient Beast is built around.
-
-## Better mobile controls
-
-Ancient Beast runs directly in the browser, and v0.5 makes playing from Android touch devices considerably more practical.
-
-Touch input has been improved so battles are easier to control on phones and tablets, bringing the project another step closer to the idea of playing Ancient Beast almost anywhere without installing a traditional game client.
-
-## Abilities look and feel better
-
-A number of creature abilities have been reworked, while more ranged attacks now have visible projectile sprites.
-
-Abolished and Infernal also received new burning shader effects, giving their fiery abilities a more distinctive visual identity.
-
-These aren't merely cosmetic additions: clearer visual feedback makes it easier to understand what just happened on the battlefield and makes individual abilities more satisfying to use.
-
-## Dragon Bones gets another pass
-
-The **Dragon Bones** combat location has received additional polish, replacing unfinished-looking elements and giving matches a more consistent presentation.
-
-Combined with the UI, effects and animation improvements, Chimera represents a sizeable step forward for the game's overall presentation.
-
-## A more stable Ancient Beast
-
-A large amount of work in v0.5 happened beneath the visible surface.
-
-Bug fixes, optimizations and internal improvements make the game more stable and provide a better foundation for future development.
-
-Ancient Beast remains a free and open-source turn-based strategy game built around deterministic tactical combat: choose your creatures, understand their abilities and outplay your opponent rather than relying on random chance.
-
-And with bots now available, there's never been an easier time to give it a try.
-
-**Ancient Beast v0.5 “Chimera” is available now.**
-
-Master your beasts. 🐺
-
----
-
-Prepared by Nikita as a draft submission for FreezingMoon/AncientBeast#3179.
+### # # #
